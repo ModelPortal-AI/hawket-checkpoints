@@ -1,0 +1,5 @@
+github.com/ModelPortal-AI/hawket-checkpoints
+398
+xHCx3M+6gK4VcgekUIYAy3chdnlGK4MNUbeM/dJjmy4=
+
+— github.com/ModelPortal-AI/hawket-checkpoints zFMJ5mLQsEJ3Bxxvuu+/McQ6nTTRf8348j7mbgNu5WH8llEwhLt8N9g+8dh7eYAciBrEtiv73q/fRSzZyJ6MkGT9MAQ=
